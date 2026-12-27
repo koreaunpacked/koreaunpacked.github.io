@@ -260,6 +260,7 @@
     spicynoodles: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-spicy-noodles-cheese-sausage.html',
     arrival: 'https://koreaunpacked1.blogspot.com/2026/12/incheon-airport-to-seoul-arrival-route-2027.html',
     hotteokcombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-hotteok-vanilla-ice-cream.html',
+    essentials: 'https://koreaunpacked1.blogspot.com/2026/12/korea-travel-essentials-checklist-2027.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -290,6 +291,7 @@
     spicynoodles: 'Spicy Noodles, Cheese & Sausage: The Korean Convenience Store Combo That Tames the Fire',
     arrival: 'Incheon Airport Arrival Guide 2027: Gate to Seoul Hotel, Step by Step',
     hotteokcombo: 'Hotteok and Vanilla Ice Cream: Korean Convenience Store Combo',
+    essentials: 'Korea Travel Essentials Checklist 2027: Plug Adapter (220V), Power Bank Rules & Winter Gear',
     tax: 'Korea Tax Refund Guide'
   };
 
