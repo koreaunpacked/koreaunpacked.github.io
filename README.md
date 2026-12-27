@@ -1,6 +1,6 @@
 # Korea Unpacked Toolkit — Korea 2026 Travel Hub
 
-The all-in-one companion site to the **Korea Unpacked** blog (https://koreaunpacked1.blogspot.com): a filtered **Guide Hub** for all 28 Korea Unpacked guides, **5 free interactive tools**, a **Most Booked Essentials** strip and a **Recommended Essentials & Tours** section — matching the blog's Thom Browne-inspired look (matte gray `#67686D`, navy `#1B2446`, red `#E31837`, crisp white cards, modern rotating taegeuk mark (navy + crimson + white)).
+The all-in-one companion site to the **Korea Unpacked** blog (https://koreaunpacked1.blogspot.com): a filtered **Guide Hub** for all 29 Korea Unpacked guides, **5 free interactive tools**, a **Most Booked Essentials** strip and a **Recommended Essentials & Tours** section — matching the blog's Thom Browne-inspired look (matte gray `#67686D`, navy `#1B2446`, red `#E31837`, crisp white cards, modern rotating taegeuk mark (navy + crimson + white)).
 
 Pure HTML/CSS/JS — no build step, no dependencies. Hosted on GitHub Pages.
 
@@ -8,7 +8,7 @@ Pure HTML/CSS/JS — no build step, no dependencies. Hosted on GitHub Pages.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The hub: sticky category nav (All Guides / Airport & Transit / Seoul Areas / Food & Apps / Shopping & Tax / Interactive Tools / Tours & eSIM), hero + quick-start chips, **Most Booked Essentials** (6 offers near the fold), **Start Here** 4-step cards, **Guide Hub** (24 posts with category filter, live search, key takeaways, read time), **5 tools** (`#transit`, `#tax`, `#order`, `#planner`, `#checklist`), **Recommended Essentials & Tours** (`#essentials`), **FAQ** (`#faq`). |
+| `index.html` | The hub: sticky category nav (All Guides / Airport & Transit / Areas & Itineraries / Food & Apps / Shopping & Tax / Interactive Tools / Tours & eSIM), hero + quick-start chips, **Most Booked Essentials** (6 offers near the fold), **Start Here** 4-step cards, **Guide Hub** (24 posts with category filter, live search, key takeaways, read time), **5 tools** (`#transit`, `#tax`, `#order`, `#planner`, `#checklist`), **Recommended Essentials & Tours** (`#essentials`), **FAQ** (`#faq`). |
 | `styles.css` | Theme + all v2 hub components (sticky header, guide cards, offer cards, planner day cards, checklist, FAQ). Mobile-first, responsive at 1024 / 1000 / 860 / 720 / 380 px. |
 | `app.js` | Guide hub filter + search (`?q=` landing too), Transit Card Finder, Tax Refund & FX converter, Restaurant Allergy Card generator, **1–5 Day Itinerary Planner** (3 vibes × 5 days), **Pre-Flight Checklist** (localStorage), rates editor, card overlay. |
 | `about.html` | About page, sources, editorial & affiliate disclosure, disclaimer (AdSense review). |
@@ -44,9 +44,9 @@ python3 -m http.server 8000
 
 - `<title>`: `Korea Travel 2026 Tools: Seoul Transit Card & Tax Refund Calculator + Seoul Guides | Korea Unpacked`
 - Keyword-rich `<meta name="description">`, Open Graph + Twitter cards, canonical, favicon.
-- JSON-LD `@graph` in `index.html`: `WebSite` (with `SearchAction` → `/?q={search_term_string}`), **5 × `WebApplication`**, `ItemList` (28 guides), `FAQPage` (8 Q&As matching the visible FAQ).
+- JSON-LD `@graph` in `index.html`: `WebSite` (with `SearchAction` → `/?q={search_term_string}`), **5 × `WebApplication`**, `ItemList` (29 guides), `FAQPage` (8 Q&As matching the visible FAQ).
 - `sitemap.xml` (home, about, privacy — lastmod 2026-12-20) and `robots.txt` (allows Googlebot, Mediapartners-Google and AdsBot-Google, points to the sitemap).
-- Every one of the 28 Korea Unpacked posts is linked at least twice: from its guide card and from the footer; most are also linked from tool extras, the planner and the `ItemList` JSON-LD.
+- Every one of the 29 Korea Unpacked posts is linked at least twice: from its guide card and from the footer; most are also linked from tool extras, the planner and the `ItemList` JSON-LD.
 - Guide search supports `?q=…` (e.g. `/?q=hanbok`) for shareable filtered links and the `SearchAction`.
 
 ## 3. Google AdSense
@@ -123,6 +123,7 @@ Partner card ratings / review counts / booking volumes were read from the partne
 | Convenience store combos | Banana milk 240 ml ₩1,800; Buldak big cup ₩1,800; triangle kimbap ₩1,200–1,400; gimbap roll ₩3,300–3,800; cup tteokbokki ₩2,900–3,700; 1+1 / 2+1 deals at the register | Post #19 |
 | Strawberry milk shake hack | Strawberry milk 300 ml ₩2,100 (2+1 → ~₩1,400 each); strawberry ice cream bar ₩1,500–3,300; ice cup ₩800 regular / ₩1,000 large; total ~₩3,600 | Post #22 |
 | Seoul weather by month | KMA 1991–2020 Seoul normals: Jan 2.1°C / −5.5°C; Aug 30.0°C; July rain 414 mm (year 1,417.9 mm); monsoon normal Jun 25–Jul 26 (2026 started Jul 1); first frost Oct 28, first snow Nov 20; fine dust seasonal management Dec 1–Mar 31 | Post #23 |
+| Busan 3-day itinerary 2027 | KTX Seoul→Busan ₩54,400 standard (Suseo ₩52,900), 2h18m fastest; tickets 2 months ahead 07:00 KST (Oct 1, 2026) · Blueline Park Sky Capsule 2/3/4 pax ₩50,000/55,000/60,000, Beach Train ₩10,000, package ₩73,000 (2); booking opens Tue 07:00 KST 4 weeks ahead · Gwangalli drone show Sat 19:00 & 21:00 (Oct–Feb) · Gamcheon 09:00–18:00 from Jan 1, 2027, map ₩2,000→₩3,000 · Jagalchi closed 1st/3rd/5th Tue · Songdo cable car Air ₩19,000 / Crystal ₩24,000 · Busan subway ₩1,600–1,800, bus ₩1,550 · Taejongdae Danubi suspended since Jul 6, 2026 | Post #29 |
 | Korea travel essentials 2027 | 220V 60Hz Type C/F (IEC World Plugs) · power banks from Apr 20, 2026: max 2 per person, ≤160Wh, carry-on only, no in-flight charging/use (MOLIT Apr 8, 2026), 100–160Wh needs airline approval · rechargeable hand warmers blocked by most Korean airlines (Korea Times Jan 17, 2026) · 20,000mAh ≈ 74Wh | Post #28 |
 | Hotteok + vanilla ice cream combo | Samlip honey hotteok ₩2,600 (2+1 promo history) · Samlip mini honey hotteok ₩2,600 · CU buckwheat seed hotteok ₩2,500 · Lotte Gugu Cone ₩2,500 (CU 2+1 in Dec) · 7-Eleven Milk Vanilla Cone ₩3,000 (1+1 in Dec) · Binggrae Together Vanilla ₩9,800 (GS25 ₩6,900 Dec 1–31) · Lalasweet Vanilla Bean Mini Cup ₩3,900 (GS25 1+1) · Natuur ₩5,900 / Häagen-Dazs ₩6,900 · combo ~₩5,100 | Post #27 |
 | Incheon Airport arrival 2027 | AREX Express ₩13,000 (discounted; regular T1 ₩18,500 / T2 ₩19,100) · AREX all-stop ₩4,750 (T1) / ₩5,350 (T2) · Airport Limousine 6001/6015 ₩17,000 · K-Limousine 6701/6703 ₩18,000 · International Taxi ₩70,000–95,000 · taxi base ₩4,800 + 20–40% late night · customs declaration only over US$800 · e-Arrival Card site under maintenance Dec 14, 2026 – Jan 6, 2027 (paper arrival card) | Post #26 |
