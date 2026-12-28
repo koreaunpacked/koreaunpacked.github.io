@@ -86,6 +86,8 @@ a:hover { text-decoration: underline; }
 
 img, svg { max-width: 100%; display: block; }
 
+[hidden] { display: none !important; }
+
 .wrap { width: min(100% - 36px, var(--wrap)); margin-inline: auto; }
 
 .skip-link {
@@ -371,7 +373,6 @@ img, svg { max-width: 100%; display: block; }
 
 /* ---------- Result area ---------- */
 .result-area { margin-top: 28px; display: flex; flex-direction: column; gap: 20px; }
-.result-area[hidden] { display: none; }
 .result-block {
   padding: 26px; border-radius: var(--radius-lg);
   background: linear-gradient(160deg, rgba(20, 30, 74, 0.92), rgba(10, 16, 42, 0.94));
