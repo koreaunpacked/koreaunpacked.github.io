@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LuckyPick Today">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141E4C"/>
+      <stop offset="1" stop-color="#070B1C"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#FFF7DD"/>
+      <stop offset="0.35" stop-color="#F3D38D"/>
+      <stop offset="0.75" stop-color="#B98F49"/>
+      <stop offset="1" stop-color="#5A4319"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="13.5" fill="none" stroke="#E8C37A" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="32" cy="34" r="17" fill="url(#orb)"/>
+  <path d="M23 41c3 4 8 6 13 5" fill="none" stroke="#1A1D30" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="26" cy="28" r="3.4" fill="#fff" fill-opacity="0.75"/>
+  <path d="M32 8l1.9 4.1L38 14l-4.1 1.9L32 20l-1.9-4.1L26 14l4.1-1.9z" fill="#F6DCA8"/>
+  <path d="M48 20l1.1 2.4 2.4 1.1-2.4 1.1L48 27l-1.1-2.4-2.4-1.1 2.4-1.1z" fill="#E8C37A"/>
+</svg>
