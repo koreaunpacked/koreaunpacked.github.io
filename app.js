@@ -262,6 +262,7 @@
     hotteokcombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-hotteok-vanilla-ice-cream.html',
     essentials: 'https://koreaunpacked1.blogspot.com/2026/12/korea-travel-essentials-checklist-2027.html',
     busan3d: 'https://koreaunpacked1.blogspot.com/2026/12/busan-3-day-itinerary-2027.html',
+    creambuncombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-yonsei-cream-bun-coffee-milk.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -294,6 +295,7 @@
     hotteokcombo: 'Hotteok and Vanilla Ice Cream: Korean Convenience Store Combo',
     essentials: 'Korea Travel Essentials Checklist 2027: Plug Adapter (220V), Power Bank Rules & Winter Gear',
     busan3d: 'Busan 3-Day Itinerary 2027: KTX, Haeundae Blueline Park, Gamcheon & Budget Tips',
+    creambuncombo: 'Yonsei Cream Bun and Coffee Milk: Korean Convenience Store Combo',
     tax: 'Korea Tax Refund Guide'
   };
 
