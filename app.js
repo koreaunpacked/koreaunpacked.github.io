@@ -264,6 +264,7 @@
     busan3d: 'https://koreaunpacked1.blogspot.com/2026/12/busan-3-day-itinerary-2027.html',
     creambuncombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-yonsei-cream-bun-coffee-milk.html',
     lotto645: 'https://koreaunpacked1.blogspot.com/2026/12/how-to-play-korean-lotto-645-foreigner-guide.html',
+    chocopiecombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-choco-pie-milk-shake.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -298,6 +299,7 @@
     busan3d: 'Busan 3-Day Itinerary 2027: KTX, Haeundae Blueline Park, Gamcheon & Budget Tips',
     creambuncombo: 'Yonsei Cream Bun and Coffee Milk: Korean Convenience Store Combo',
     lotto645: 'How to Play Korean Lotto 6/45 as a Foreigner: Prize Money, Taxes & Where to Buy',
+    chocopiecombo: 'Choco Pie and Milk Shake: Korean Convenience Store Combo',
     tax: 'Korea Tax Refund Guide'
   };
 
