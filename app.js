@@ -267,6 +267,7 @@
     chocopiecombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-choco-pie-milk-shake.html',
     nyebell: 'https://koreaunpacked1.blogspot.com/2026/12/seoul-new-years-eve-bosingak-bell-subway-guide-2027.html',
     yakgwacombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-yakgwa-vanilla-ice-cream.html',
+    sledding: 'https://koreaunpacked1.blogspot.com/2026/12/hangang-snow-sledding-2026-2027-ttukseom-yeouido.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -304,6 +305,7 @@
     chocopiecombo: 'Choco Pie and Milk Shake: Korean Convenience Store Combo',
     nyebell: 'Seoul New Year\'s Eve 2027: Bosingak Bell-Ringing, Jonggak Station Closure & 2 AM Subway Guide',
     yakgwacombo: 'Yakgwa and Vanilla Ice Cream: Korean Honey Cookie Sundae',
+    sledding: 'Hangang Snow Sledding 2026–27: Ttukseom & Yeouido Open Dec 31, Jamwon Closed',
     tax: 'Korea Tax Refund Guide'
   };
 
