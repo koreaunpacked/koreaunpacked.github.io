@@ -269,6 +269,7 @@
     yakgwacombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-yakgwa-vanilla-ice-cream.html',
     sledding: 'https://koreaunpacked1.blogspot.com/2026/12/hangang-snow-sledding-2026-2027-ttukseom-yeouido.html',
     tteokbokkicombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-creamy-tteokbokki-cream-soup.html',
+    palaceticket: 'https://koreaunpacked1.blogspot.com/2026/12/seoul-palace-online-tickets-qr-2027.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -308,6 +309,7 @@
     yakgwacombo: 'Yakgwa and Vanilla Ice Cream: Korean Honey Cookie Sundae',
     sledding: 'Hangang Snow Sledding 2026–27: Ttukseom & Yeouido Open Dec 31, Jamwon Closed',
     tteokbokkicombo: 'Creamy Tteokbokki: Spicy Rice Cakes Meet Cream Soup',
+    palaceticket: 'Seoul Palace Tickets Go Online Jan 1, 2027: Enter Gyeongbokgung With a QR Code',
     tax: 'Korea Tax Refund Guide'
   };
 
