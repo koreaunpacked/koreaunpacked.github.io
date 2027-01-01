@@ -271,6 +271,7 @@
     tteokbokkicombo: 'https://koreaunpacked1.blogspot.com/2026/12/korean-convenience-store-combo-creamy-tteokbokki-cream-soup.html',
     palaceticket: 'https://koreaunpacked1.blogspot.com/2026/12/seoul-palace-online-tickets-qr-2027.html',
     pinegrape: 'https://koreaunpacked1.blogspot.com/2027/01/korean-convenience-store-combo-pine-needle-soda-grape.html',
+    grandsale: 'https://koreaunpacked1.blogspot.com/2027/01/korea-grand-sale-2027-myeongdong-welcome-center.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -312,6 +313,7 @@
     tteokbokkicombo: 'Creamy Tteokbokki: Spicy Rice Cakes Meet Cream Soup',
     palaceticket: 'Seoul Palace Tickets Go Online Jan 1, 2027: Enter Gyeongbokgung With a QR Code',
     pinegrape: 'Pine Needle Soda + Grape Drink: Korea\'s Weirdest Convenience Store Mix',
+    grandsale: 'Korea Grand Sale 2027: Where Foreign Visitors Pick Up Coupons in Myeongdong',
     tax: 'Korea Tax Refund Guide'
   };
 
