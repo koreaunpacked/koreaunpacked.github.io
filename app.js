@@ -273,6 +273,7 @@
     pinegrape: 'https://koreaunpacked1.blogspot.com/2027/01/korean-convenience-store-combo-pine-needle-soda-grape.html',
     grandsale: 'https://koreaunpacked1.blogspot.com/2027/01/korea-grand-sale-2027-myeongdong-welcome-center.html',
     pistachiomeringue: 'https://koreaunpacked1.blogspot.com/2027/01/cu-pistachio-meringue-roll-korean-convenience-store-dessert.html',
+    tmoneyiphone: 'https://koreaunpacked1.blogspot.com/2027/01/iphone-tmoney-mobiletmoney-foreigners-2027.html',
     tax: 'https://koreaunpacked1.blogspot.com/2026/12/korea-tax-refund-guide-2026.html'
   };
 
@@ -316,6 +317,7 @@
     pinegrape: 'Pine Needle Soda + Grape Drink: Korea\'s Weirdest Convenience Store Mix',
     grandsale: 'Korea Grand Sale 2027: Where Foreign Visitors Pick Up Coupons in Myeongdong',
     pistachiomeringue: 'CU Pistachio Meringue Roll: Korea\'s New Convenience Store Dessert',
+    tmoneyiphone: "T-money on iPhone for Visitors: No Sign-Up, but Visa Won't Top It Up",
     tax: 'Korea Tax Refund Guide'
   };
 
